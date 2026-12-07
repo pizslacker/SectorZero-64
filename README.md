@@ -34,7 +34,7 @@ A bare-metal `x86_64` bootloader and freestanding `64-bit` `C` kernel implementa
 
 ```text
 .
-├── LICENSE           # GPLv3 license
+├── LICENSE           # MIT license
 ├── Makefile          # Build scripts, emulator runners, and debug targets
 ├── README.md         # Architecture documentation and usage guide
 ├── boot.asm          # 16-bit MBR bootloader, paging table setup, and Long Mode jump
@@ -126,8 +126,8 @@ make clean
 | `0x80000 - 0x90000` | 64-bit Stack Space (Top at 0x90000) |
 | `0xB8000 - 0xB8FA0` | Color Text VGA Buffer (80 columns × 25 rows) |
 
-### License
+## License
 
-This project is open-source software licensed under the GNU General Public License v3.0 (GPLv3). See the [LICENSE](LICENSE) file for terms and conditions.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 Copyright (C) k!M/pizslacker 2026

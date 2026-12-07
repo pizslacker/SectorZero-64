@@ -1,4 +1,7 @@
-/* 0x7C00-64 Linker Script (64-Bit) */
+/* linker.ld
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 k!M/pizslacker
+ */
 OUTPUT_FORMAT("binary")
 ENTRY(_start)
 
